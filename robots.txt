@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gcanciobello1997-wq.github.io/english-with-gaby/sitemap.xml
