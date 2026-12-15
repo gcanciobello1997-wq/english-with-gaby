@@ -1,11 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://gcanciobello1997-wq.github.io/english-with-gaby/</loc>
-    <lastmod>2026-12-15</lastmod>
-  </url>
-  <url>
-    <loc>https://gcanciobello1997-wq.github.io/english-with-gaby/en.html</loc>
-    <lastmod>2026-12-15</lastmod>
-  </url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url><loc>https://gcanciobello1997-wq.github.io/english-with-gaby/</loc><xhtml:link rel="alternate" hreflang="en" href="https://gcanciobello1997-wq.github.io/english-with-gaby/en.html"/></url>
+<url><loc>https://gcanciobello1997-wq.github.io/english-with-gaby/en.html</loc><xhtml:link rel="alternate" hreflang="es" href="https://gcanciobello1997-wq.github.io/english-with-gaby/"/></url>
+<url><loc>https://gcanciobello1997-wq.github.io/english-with-gaby/ingles-para-el-trabajo.html</loc></url>
+<url><loc>https://gcanciobello1997-wq.github.io/english-with-gaby/clases-de-ingles-en-grupo.html</loc></url>
+<url><loc>https://gcanciobello1997-wq.github.io/english-with-gaby/ingles-para-viajar.html</loc></url>
+<url><loc>https://gcanciobello1997-wq.github.io/english-with-gaby/ingles-desde-cero.html</loc></url>
+<url><loc>https://gcanciobello1997-wq.github.io/english-with-gaby/blog/errores-tipicos-en-ingles.html</loc></url>
+<url><loc>https://gcanciobello1997-wq.github.io/english-with-gaby/blog/cuanto-se-tarda-en-pasar-de-a2-a-b1.html</loc></url>
+<url><loc>https://gcanciobello1997-wq.github.io/english-with-gaby/test-de-nivel.html</loc></url>
+<url><loc>https://gcanciobello1997-wq.github.io/english-with-gaby/recursos.html</loc></url>
 </urlset>

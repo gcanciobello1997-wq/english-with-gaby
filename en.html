@@ -59,6 +59,8 @@ button{font:inherit;cursor:pointer}
       <a href="#platform">My platform</a>
       <a href="#prices">Prices</a>
       <a href="#chat">Questions</a>
+      <a href="test-de-nivel.html">Level test</a>
+      <a href="recursos.html">Resources</a>
       <div class="sw" aria-label="Language / Idioma"><span class="knob"></span><a href="en.html" aria-current="page">EN</a><a href="index.html" hreflang="es">ES</a></div>
     </div>
   </div>
@@ -109,7 +111,7 @@ button{font:inherit;cursor:pointer}
     <div class="me"><img src="gaby.webp" alt="Gaby, online English teacher" width="668" height="604"></div>
 
     <div class="st" style="background:var(--butter);left:3%;top:8%;rotate:-6deg"><span class="hand">1:1 or groups</span>Just you, or up to 3 people</div>
-    <div class="st" style="background:var(--mint);left:6%;top:44%;rotate:4deg"><span class="hand">A1 → C1</span>We start from your level</div>
+    <div class="st" style="background:var(--mint);left:6%;top:44%;rotate:4deg"><span class="hand">A1 → C1</span>Not sure? <a href="test-de-nivel.html" style="color:inherit">Take the test</a></div>
     <div class="st" style="background:#fff;left:15%;top:72%;rotate:-3deg"><span class="hand">No boring books</span>Topics you actually like</div>
     <div class="st round" style="background:var(--pink);left:72%;top:40%;rotate:8deg">from<span class="hand" style="font-size:38px">14€</span>a class</div>
     <div class="st" style="background:#fff;left:40%;top:86%;rotate:2deg"><span class="hand">20 min free</span>for your first consultation</div>
@@ -213,6 +215,28 @@ button{font:inherit;cursor:pointer}
       <img src="studyroom.webp" alt="The Study room: an illustrated classroom with the teacher's desk, student desks, a word of the day board and a town outside the window" width="1496" height="834" style="width:100%;height:auto;display:block;border-radius:20px;box-shadow:0 30px 60px rgba(0,0,0,.35)">
       <figcaption class="small" style="color:#E9D8F2;margin-top:18px;text-align:right">The Study room, as my students see it</figcaption>
     </figure>
+  </div>
+</section>
+
+<style>
+.goals{padding:0 0 30px}
+.gl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}
+.gl a{background:#fff;border-radius:22px;padding:20px;text-decoration:none;color:var(--ink);transition:background .2s}
+.gl a:hover{background:#F3E8FF}
+.gl b{display:block;font:800 20px/1.2 Fraunces,Georgia,serif;color:var(--plum);margin-bottom:6px}
+@media(max-width:900px){.gl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.gl{grid-template-columns:1fr}}
+</style>
+<section class="goals" style="padding-top:90px">
+  <div class="in">
+    <p class="hand" style="font-size:21px;color:var(--pinkD)">whatever your goal</p>
+    <h2>Classes for what you need</h2>
+    <div class="gl">
+      <a href="ingles-para-el-trabajo.html"><b>English for work</b>Meetings, emails, calls and interviews.</a>
+      <a href="clases-de-ingles-en-grupo.html"><b>Small groups</b>With your partner, friends or colleagues, up to 3.</a>
+      <a href="ingles-para-viajar.html"><b>English for travel</b>Airports, hotels, restaurants and more.</a>
+      <a href="ingles-desde-cero.html"><b>From zero</b>For adults starting at A1.</a>
+    </div>
   </div>
 </section>
 
@@ -341,7 +365,8 @@ button{font:inherit;cursor:pointer}
 .send{display:flex;gap:10px;flex-wrap:wrap}
 .copied{font-size:14px;color:#1f5a38;font-weight:700;align-self:center}
 @media(max-width:860px){.bk{grid-template-columns:1fr}.post{padding:70px 0}.form{padding:20px}}
-footer{background:var(--plum);color:#E9D8F2;text-align:center;padding:26px 20px;font-size:14px}
+footer{background:var(--plum);color:#E9D8F2;padding:30px 20px;font-size:14px}
+footer a{color:#fff;font-weight:600;text-decoration:none}
 </style>
 <section class="post" id="contact">
   <div class="in bk">
@@ -370,7 +395,10 @@ footer{background:var(--plum);color:#E9D8F2;text-align:center;padding:26px 20px;
     </div>
   </div>
 </section>
-<footer>© 2026 English with Gaby · Online English classes for adults</footer>
+<footer><div style="max-width:1180px;margin:0 auto;display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:space-between;text-align:left">
+  <span>© 2026 English with Gaby · Online English classes for adults</span>
+  <nav aria-label="More pages" style="display:flex;flex-wrap:wrap;gap:8px 18px"><a href="ingles-para-el-trabajo.html">Inglés para el trabajo</a><a href="clases-de-ingles-en-grupo.html">Clases en grupo</a><a href="ingles-para-viajar.html">Inglés para viajar</a><a href="ingles-desde-cero.html">Inglés desde cero</a><a href="test-de-nivel.html">Test de nivel</a><a href="recursos.html">Recursos</a></nav>
+</div></footer>
 
 <script>
 {
