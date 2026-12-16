@@ -15,11 +15,11 @@
 <meta property="og:url" content="https://gcanciobello1997-wq.github.io/english-with-gaby/test-de-nivel.html">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23CDADFE'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='38' font-weight='700' text-anchor='middle' fill='%233E1F47'%3EG%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,100..900,0..100,0..1&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "Test de nivel de inglés gratis", "description": "Test de nivel de inglés gratis y exigente: de A1 a C1 según el Marco Común Europeo. Se adapta a ti, se para en tu límite y te dice tu nivel real con tus errores.", "inLanguage": "es", "areaServed": "Online", "provider": {"@type": "Person", "name": "Gaby", "jobTitle": "Profesora de inglés online"}, "offers": {"@type": "AggregateOffer", "priceCurrency": "EUR", "lowPrice": "13", "highPrice": "20"}, "url": "https://gcanciobello1997-wq.github.io/english-with-gaby/test-de-nivel.html"}</script>
 <style>
 :root{--lav:#CDADFE;--lavD:#B48CF5;--cream:#FFF8EE;--plum:#3E1F47;--ink:#2E2233;--mut:#6B5A70;--pink:#F49BB6;--pinkD:#C9416B;--butter:#FFE27A;--mint:#BFEAD3;--peach:#FFC9A8}
-*{box-sizing:border-box;min-width:0}
+*{box-sizing:border-box;min-width:0;font-variation-settings:"SOFT" 100,"WONK" 1}
 body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.7 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
 a{color:var(--pinkD)}
 h1,h2,h3{font-family:Fraunces,Georgia,serif;color:var(--plum);line-height:1.12;text-wrap:balance}
@@ -106,6 +106,12 @@ footer a{color:#fff;text-decoration:none;font-weight:600}
 .bk div{display:grid;grid-template-columns:44px minmax(0,1fr) 64px;gap:10px;align-items:center;font-weight:700;color:var(--plum);font-size:15px}
 .bk i{display:block;height:14px;border-radius:99px;background:#F1E8FB;overflow:hidden}.bk i b{display:block;height:100%;background:var(--lavD)}
 .bk i b.pass{background:#5BBF86}
+.share{display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:20px;align-items:center;margin-top:24px;padding:20px;border-radius:20px;background:#F3E8FF}
+.share b{font:800 21px Fraunces,Georgia,serif;color:var(--plum)}
+.share p{margin:6px 0 12px;font-size:15px}
+.share img{width:150px;border-radius:14px;box-shadow:0 8px 20px rgba(62,31,71,.2)}
+.shb{display:flex;gap:10px;flex-wrap:wrap}
+@media(max-width:520px){.share{grid-template-columns:1fr}.share img{width:120px;order:-1}}
 .rev{margin-top:20px}.rev li{margin-bottom:10px}
 .rev s{color:#8E2446}.rev em{color:#1F5A38;font-style:normal;font-weight:700}
 </style>
@@ -238,9 +244,40 @@ function finish(){
   const again=document.createElement('button');again.className='go2 alt';again.type='button';again.textContent='Repetir el test';again.onclick=()=>{li=0;qi=0;score={};wrong=[];done=0;r.hidden=true;$('quiz').hidden=false;show()};
   cta.append(a,again);
   r.append(h,big,d,bk,cta);
+  const sh=document.createElement('div');sh.className='share';
+  sh.innerHTML='<div><b>Comparte tu resultado</b><p>Guarda tu tarjeta y súbela a tus stories. ¡Reta a tus amigos a hacer el test!</p><div class="shb"></div></div><img alt="Tarjeta con tu nivel de inglés">';
+  r.append(sh);
+  makeCard(level).then(blob=>{if(!blob)return;const url=URL.createObjectURL(blob);sh.querySelector('img').src=url;const box=sh.querySelector('.shb');
+    const file=new File([blob],'mi-nivel-de-ingles-'+level+'.png',{type:'image/png'});
+    if(navigator.canShare&&navigator.canShare({files:[file]})){const sb=document.createElement('button');sb.className='go2';sb.type='button';sb.textContent='Compartir';sb.onclick=()=>navigator.share({files:[file],text:'Mi nivel de inglés: '+level+'. ¿Y el tuyo?'}).catch(()=>{});box.append(sb)}
+    const dl=document.createElement('a');dl.className='go2 alt';dl.style.cssText='text-decoration:none;display:inline-flex;align-items:center';dl.href=url;dl.download=file.name;dl.textContent='Guardar imagen';box.append(dl)});
   if(wrong.length){const det=document.createElement('details');det.className='rev';const sm=document.createElement('summary');sm.textContent='Ver mis errores ('+wrong.length+')';sm.style.cssText='cursor:pointer;font-weight:800;color:var(--plum)';det.append(sm);const ul=document.createElement('ul');
     wrong.forEach(([lv,qq,g,c])=>{const li2=document.createElement('li');li2.append(lv+' · '+qq.replace('___','…')+' → ');const s=document.createElement('s');s.textContent=g;const e=document.createElement('em');e.textContent=' '+c;li2.append(s,e);ul.append(li2)});det.append(ul);r.append(det)}
   r.scrollIntoView({behavior:'smooth',block:'start'});
+}
+async function makeCard(level){
+  try{
+  const c=document.createElement('canvas');c.width=1080;c.height=1920;const x=c.getContext('2d');
+  try{await Promise.all([document.fonts.load('800 300px Fraunces'),document.fonts.load('700 48px "Plus Jakarta Sans"')])}catch(e){}
+  const SER='Fraunces, Georgia, serif',SAN='"Plus Jakarta Sans", Arial, sans-serif';
+  x.fillStyle='#CDADFE';x.fillRect(0,0,1080,1920);x.fillStyle='rgba(62,31,71,.13)';
+  for(let i=22;i<1080;i+=44)for(let j=22;j<1920;j+=44){x.beginPath();x.arc(i,j,3,0,7);x.fill()}
+  x.fillStyle='#3E1F47';x.textAlign='center';x.font='800 64px '+SER;x.fillText('English with Gaby',540,180);
+  const rr=(X,Y,W,H,R)=>{x.beginPath();x.moveTo(X+R,Y);x.arcTo(X+W,Y,X+W,Y+H,R);x.arcTo(X+W,Y+H,X,Y+H,R);x.arcTo(X,Y+H,X,Y,R);x.arcTo(X,Y,X+W,Y,R);x.closePath()};
+  x.fillStyle='#fff';rr(90,280,900,1080,60);x.fill();
+  x.fillStyle='#C9416B';x.font='700 46px '+SAN;x.fillText('Mi nivel de inglés',540,410);
+  x.fillStyle='#3E1F47';x.font='800 330px '+SER;x.fillText(level,540,760);
+  const names={'Pre-A1':'¡Empezando!',A1:'Inicial',A2:'Básico',B1:'Intermedio',B2:'Intermedio alto',C1:'Avanzado'};
+  x.font='800 60px '+SER;const nm=names[level]||'';const tw=x.measureText(nm).width+80;x.fillStyle='#FFE27A';rr(540-tw/2,830,tw,100,50);x.fill();x.fillStyle='#3E1F47';x.fillText(nm,540,900);
+  x.font='500 40px '+SAN;x.fillStyle='#4A3A50';
+  const words=(DESC[level]||'').split(' ');let line='',y=1030;for(const w of words){const t=line?line+' '+w:w;if(x.measureText(t).width>760){x.fillText(line,540,y);line=w;y+=56}else line=t}if(line)x.fillText(line,540,y);
+  const img=new Image();img.src='gaby.webp';await img.decode().catch(()=>{});
+  if(img.naturalWidth){const W=520,H=W*img.naturalHeight/img.naturalWidth;x.save();x.translate(330,1500);x.rotate(-.05);x.drawImage(img,-W/2,-H/2,W,H);x.restore()}
+  x.fillStyle='#fff';rr(600,1400,400,200,44);x.fill();x.beginPath();x.moveTo(630,1560);x.lineTo(590,1640);x.lineTo(700,1590);x.fill();
+  x.fillStyle='#3E1F47';x.font='800 50px '+SER;x.fillText('¿Y el tuyo?',800,1488);x.font='600 36px '+SAN;x.fillText('Haz el test gratis',800,1550);
+  x.font='600 32px '+SAN;x.fillStyle='#3E1F47';x.fillText('gcanciobello1997-wq.github.io/english-with-gaby/test-de-nivel',540,1850);
+  return await new Promise(res=>c.toBlob(res,'image/png'));
+  }catch(e){return null}
 }
 $('start').onclick=()=>{$('intro').hidden=true;$('quiz').hidden=false;show()};
 }

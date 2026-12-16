@@ -21,10 +21,10 @@
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Person", "name": "Gaby", "jobTitle": "Profesora de inglés online", "email": "mailto:gcanciobello1997@gmail.com", "telephone": "+34624697837", "knowsLanguage": ["en", "es"], "makesOffer": [{"@type": "Offer", "name": "1 clase de 45 min", "price": "16", "priceCurrency": "EUR"}, {"@type": "Offer", "name": "5 clases de 45 min", "price": "70", "priceCurrency": "EUR"}, {"@type": "Offer", "name": "10 clases de 45 min", "price": "130", "priceCurrency": "EUR"}, {"@type": "Offer", "name": "1 clase de 1 h", "price": "20", "priceCurrency": "EUR"}, {"@type": "Offer", "name": "5 clases de 1 h", "price": "90", "priceCurrency": "EUR"}, {"@type": "Offer", "name": "10 clases de 1 h", "price": "170", "priceCurrency": "EUR"}], "url": "https://gcanciobello1997-wq.github.io/english-with-gaby/"}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Qué necesito para una clase online?", "acceptedAnswer": {"@type": "Answer", "text": "Un ordenador, tablet o móvil con cámara y micrófono, y una conexión a internet estable."}}, {"@type": "Question", "name": "No sé mi nivel. ¿Es un problema?", "acceptedAnswer": {"@type": "Answer", "text": "No. En una primera consulta gratis de 20 minutos vemos tu nivel y lo que necesitas."}}, {"@type": "Question", "name": "¿Hay deberes?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, después de cada clase tienes deberes en tu propia plataforma, con nota y comentarios."}}, {"@type": "Question", "name": "¿Cómo funcionan los packs?", "acceptedAnswer": {"@type": "Answer", "text": "Pagas 5 o 10 clases de una vez y cada clase te sale más barata."}}, {"@type": "Question", "name": "¿Hay clases en grupo?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, en grupos pequeños de hasta 3 personas."}}]}]</script>
 <meta name="claude:search" content="A bilingual English/Spanish website for Gaby, an online English teacher for adults, one-to-one or in groups of up to 3, with a free 20-minute first consultation. A lavender scrapbook board with her photo sticker and draggable notes, a clickable lesson clock, a working demo of her own homework platform, a quiz that picks a class and price, and an FAQ styled as a chat. Tutor landing page.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,100..900,0..100,0..1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light;--lav:#CDADFE;--lavD:#B48CF5;--cream:#FFF8EE;--plum:#3E1F47;--ink:#2E2233;--mut:#6B5A70;--pink:#F49BB6;--pinkD:#C9416B;--butter:#FFE27A;--mint:#BFEAD3;--peach:#FFC9A8}
-*{box-sizing:border-box;min-width:0}
+*{box-sizing:border-box;min-width:0;font-variation-settings:"SOFT" 100,"WONK" 1}
 html{scroll-behavior:smooth;scroll-padding-top:70px}
 body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
 h2{font:800 clamp(34px,5vw,52px)/1.05 Fraunces,Georgia,serif;color:var(--plum);margin:0}
@@ -72,7 +72,7 @@ button{font:inherit;cursor:pointer}
 .me{position:absolute;left:50%;top:52%;width:min(420px,44%);transform:translate(-50%,-50%) rotate(-3deg);filter:drop-shadow(0 14px 18px rgba(62,31,71,.25));animation:bob 5s ease-in-out infinite}
 .me img{width:100%;height:auto;display:block}
 @keyframes bob{50%{transform:translate(-50%,-53%) rotate(-1deg)}}
-.bubble{position:absolute;left:58%;top:6%;background:#fff;color:var(--plum);border-radius:26px;padding:16px 22px;max-width:330px;box-shadow:0 12px 30px rgba(62,31,71,.18);animation:pop .6s .3s both cubic-bezier(.4,1.8,.5,1)}
+.bubble{position:absolute;left:58%;top:6%;background:#fff;color:var(--plum);border-radius:26px;padding:16px 22px;max-width:380px;box-shadow:0 12px 30px rgba(62,31,71,.18);animation:pop .6s .3s both cubic-bezier(.4,1.8,.5,1)}
 .bubble::after{content:"";position:absolute;left:40px;bottom:-17px;width:30px;height:18px;background:#fff;clip-path:polygon(0 0,100% 0,15% 100%)}
 .bubble .hey{font-weight:800;font-size:17px}
 .bubble h1{font:800 30px/1.1 Fraunces,Georgia,serif;margin:4px 0 8px;color:var(--plum)}
@@ -160,10 +160,55 @@ button{font:inherit;cursor:pointer}
 </section>
 
 <style>
+.wod{padding:0 0 90px}
+.wod .in{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:48px;align-items:center}
+.wcard{background:#fff;border-radius:28px;padding:30px;position:relative;box-shadow:0 18px 40px rgba(62,31,71,.08)}
+.wcard .day{font-size:14px;font-weight:800;color:var(--mut)}
+.wtop{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:6px 0 4px}
+.wword{font:800 clamp(38px,6vw,56px)/1.05 Fraunces,Georgia,serif;color:var(--plum)}
+.say{width:52px;height:52px;border-radius:50%;border:0;background:var(--butter);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;flex:none}
+.say:hover{background:#FFD447}
+.wes{font-size:18px;font-weight:800;color:var(--pinkD)}
+.wdef{color:var(--mut);margin:8px 0 16px}
+.wex{background:#F3E8FF;border-radius:16px;padding:14px 18px;font-size:18px;color:var(--plum);display:flex;gap:12px;align-items:center;justify-content:space-between}
+.wex .say{width:40px;height:40px;background:#fff}
+.wnav{display:flex;gap:10px;margin-top:16px}
+.wnav button{border:2px solid #E4D5F5;background:#FBF7FF;border-radius:999px;padding:8px 16px;min-height:44px;font-weight:700;color:var(--plum);cursor:pointer}
+@media(max-width:820px){.wod .in{grid-template-columns:1fr}}
+</style>
+<section class="wod" id="word">
+  <div class="in">
+    <div>
+      <p class="hand" style="font-size:21px;color:var(--pinkD)">un poco de inglés cada día</p>
+      <h2>Palabra del día</h2>
+      <p class="lead" style="font-size:18px;color:var(--mut);margin-top:14px">Una palabra útil cada día, con un ejemplo. Pulsa el altavoz para escucharla. ¡Vuelve mañana para descubrir otra!</p>
+    </div>
+    <div class="wcard" aria-live="polite">
+      <div class="day" id="wday"></div>
+      <div class="wtop"><span class="wword" id="ww"></span><button class="say" type="button" id="sayw" aria-label="Listen"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#3E1F47" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg></button></div>
+      <div class="wes" id="wes"></div>
+      <p class="wdef" id="wdef"></p>
+      <div class="wex"><span id="wex"></span><button class="say" type="button" id="saye" aria-label="Listen to the example"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3E1F47" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg></button></div>
+      <div class="wnav"><button type="button" id="wprev">← Ayer</button><button type="button" id="wtoday">Hoy</button></div>
+    </div>
+  </div>
+</section>
+
+<style>
 .plat{background:var(--plum);color:#fff;padding:100px 0;position:relative;overflow:hidden}
 .plat h2{color:#fff}
 .plat .in{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:56px;align-items:center}
 .plat .lead{color:#E9D8F2;font-size:18px;margin:16px 0 22px}
+.room{position:relative}
+.hs{position:absolute;width:30px;height:30px;margin:-15px 0 0 -15px;border-radius:50%;border:3px solid #fff;background:var(--pinkD);cursor:pointer;padding:0;box-shadow:0 0 0 0 rgba(201,65,107,.6);animation:ping 2.2s infinite;z-index:2}
+.hs[aria-expanded=true]{background:var(--butter);animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 14px rgba(201,65,107,0)}100%{box-shadow:0 0 0 0 rgba(201,65,107,0)}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.tip{position:absolute;z-index:3;width:230px;background:#fff;color:var(--ink);border-radius:16px;padding:12px 14px;font-size:14px;line-height:1.45;box-shadow:0 14px 30px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:opacity .2s,transform .2s}
+.tip b{display:block;font:800 17px Fraunces,Georgia,serif;color:var(--plum);margin-bottom:2px}
+.tip.l{margin-left:22px}.tip.r{margin-left:-252px}.tip.d{margin-top:4px}.tip.u{transform:translateY(-100%);margin-top:-4px}
+.tip.on{opacity:1;pointer-events:auto}
+@media(max-width:600px){.hs{width:24px;height:24px;margin:-12px 0 0 -12px}.tip{width:190px;font-size:13px}.tip.r{margin-left:-206px}}
 .ticks{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 .ticks li{display:flex;gap:12px;align-items:flex-start;color:#fff}
 .ticks li::before{content:"";flex:none;width:22px;height:22px;margin-top:2px;border-radius:7px;background:var(--butter) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%233E1F47' stroke-width='3.5' stroke-linecap='round'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/15px no-repeat}
@@ -212,8 +257,28 @@ button{font:inherit;cursor:pointer}
       </ul>
     </div>
     <figure style="margin:0">
+      <div class="room" id="room">
       <img src="studyroom.webp" alt="The Study room: an illustrated classroom with the teacher's desk, student desks, a word of the day board and a town outside the window" width="1496" height="834" style="width:100%;height:auto;display:block;border-radius:20px;box-shadow:0 30px 60px rgba(0,0,0,.35)">
-      <figcaption class="small" style="color:#E9D8F2;margin-top:18px;text-align:right">La Study room, tal como la ven mis alumnos</figcaption>
+      <button type="button" class="hs l d" style="left:31.5%;top:3%" aria-expanded="false" aria-describedby="hs0"><span class="sr">Deberes pendientes</span></button>
+      <div class="tip l d" id="hs0" role="tooltip" style="left:31.5%;top:3%"><b>Deberes pendientes</b>Tus deberes después de cada clase, con nota al momento.</div>
+      <button type="button" class="hs l d" style="left:22.6%;top:39%" aria-expanded="false" aria-describedby="hs1"><span class="sr">Ahorcado</span></button>
+      <div class="tip l d" id="hs1" role="tooltip" style="left:22.6%;top:39%"><b>Ahorcado</b>Juega al ahorcado con las palabras de tus clases.</div>
+      <button type="button" class="hs l d" style="left:31%;top:36%" aria-expanded="false" aria-describedby="hs2"><span class="sr">Palabra del día</span></button>
+      <div class="tip l d" id="hs2" role="tooltip" style="left:31%;top:36%"><b>Palabra del día</b>Una palabra útil nueva cada día, en el tablón.</div>
+      <button type="button" class="hs l d" style="left:44%;top:34%" aria-expanded="false" aria-describedby="hs3"><span class="sr">Pregunta de la semana</span></button>
+      <div class="tip l d" id="hs3" role="tooltip" style="left:44%;top:34%"><b>Pregunta de la semana</b>Una pregunta para responder y comentar en clase.</div>
+      <button type="button" class="hs l u" style="left:16%;top:68%" aria-expanded="false" aria-describedby="hs4"><span class="sr">Clases en directo</span></button>
+      <div class="tip l u" id="hs4" role="tooltip" style="left:16%;top:68%"><b>Clases en directo</b>Sigue nuestras clases en directo desde tu pantalla.</div>
+      <button type="button" class="hs l u" style="left:42%;top:66%" aria-expanded="false" aria-describedby="hs5"><span class="sr">Tu pupitre</span></button>
+      <div class="tip l u" id="hs5" role="tooltip" style="left:42%;top:66%"><b>Tu pupitre</b>Tu sitio en la sala, con tu vocabulario guardado.</div>
+      <button type="button" class="hs l u" style="left:8.3%;top:87%" aria-expanded="false" aria-describedby="hs6"><span class="sr">Rachas</span></button>
+      <div class="tip l u" id="hs6" role="tooltip" style="left:8.3%;top:87%"><b>Rachas</b>Practica un poco cada día y mantén tu racha.</div>
+      <button type="button" class="hs l u" style="left:3.6%;top:94%" aria-expanded="false" aria-describedby="hs7"><span class="sr">Minijuegos</span></button>
+      <div class="tip l u" id="hs7" role="tooltip" style="left:3.6%;top:94%"><b>Minijuegos</b>Juegos rápidos para repasar tus palabras.</div>
+      <button type="button" class="hs r d" style="left:84%;top:10.5%" aria-expanded="false" aria-describedby="hs8"><span class="sr">El tiempo de hoy</span></button>
+      <div class="tip r d" id="hs8" role="tooltip" style="left:84%;top:10.5%"><b>El tiempo de hoy</b>La sala muestra el tiempo de hoy: la excusa perfecta para charlar.</div>
+      </div>
+      <figcaption class="small" style="color:#E9D8F2;margin-top:18px;text-align:right">La Study room, tal como la ven mis alumnos. Toca los puntos para explorarla.</figcaption>
     </figure>
   </div>
 </section>
@@ -236,6 +301,54 @@ button{font:inherit;cursor:pointer}
       <a href="clases-de-ingles-en-grupo.html"><b>Grupos reducidos</b>Con tu pareja, amigos o compañeros, hasta 3.</a>
       <a href="ingles-para-viajar.html"><b>Inglés para viajar</b>Aeropuerto, hotel, restaurantes y más.</a>
       <a href="ingles-desde-cero.html"><b>Desde cero</b>Para adultos que empiezan en A1.</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.path{padding:0 0 90px}
+.road{position:relative;display:flex;justify-content:space-between;gap:8px;margin:34px 0 0;padding:0 4px}
+.road::before{content:"";position:absolute;left:40px;right:40px;top:36px;border-top:5px dashed var(--lavD);z-index:0}
+.stop{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:6px;border:0;background:none;cursor:pointer;padding:0;min-width:64px;color:var(--plum)}
+.stop b{width:76px;height:76px;border-radius:50%;background:#fff;border:4px solid var(--lavD);display:flex;align-items:center;justify-content:center;font:800 26px Fraunces,Georgia,serif;transition:transform .2s,background .2s}
+.stop small{font-weight:700;font-size:14px;text-align:center}
+.stop:hover b{transform:scale(1.07)}
+.stop[aria-pressed=true] b{background:var(--plum);border-color:var(--plum);color:#fff;transform:scale(1.12)}
+.panel{background:#fff;border-radius:26px;padding:26px 28px;margin-top:22px}
+.pp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.pp h3{margin:0 0 10px;font:800 22px Fraunces,Georgia,serif;color:var(--plum)}
+.pp[hidden]{display:none}
+.pp ul{margin:0;padding-left:20px}.pp li{margin-bottom:6px}
+.pfoot{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:20px;padding-top:18px;border-top:2px dashed #EADFF0}
+@media(max-width:700px){.stop b{width:54px;height:54px;font-size:19px;border-width:3px}.stop small{font-size:11px}.road::before{top:27px;left:26px;right:26px}.pp{grid-template-columns:1fr;gap:16px}.panel{padding:20px}}
+</style>
+<section class="path" id="path">
+  <div class="in">
+    <p class="hand" style="font-size:21px;color:var(--pinkD)">del A1 al C1, paso a paso</p>
+    <h2>Tu camino en inglés</h2>
+    <div class="road" role="group" aria-label="Levels"><button type="button" class="stop" data-i="0" aria-pressed="false"><b>A1</b><small>Inicial</small></button><button type="button" class="stop" data-i="1" aria-pressed="false"><b>A2</b><small>Básico</small></button><button type="button" class="stop" data-i="2" aria-pressed="true"><b>B1</b><small>Intermedio</small></button><button type="button" class="stop" data-i="3" aria-pressed="false"><b>B2</b><small>Intermedio alto</small></button><button type="button" class="stop" data-i="4" aria-pressed="false"><b>C1</b><small>Avanzado</small></button></div>
+    <div class="panel" aria-live="polite">
+      <div class="pp" data-i="0" hidden>
+        <div><h3>En A1 puedes…</h3><ul><li>Presentarte y hablar de tu familia y tu rutina</li><li>Pedir en una cafetería y hacer preguntas sencillas</li><li>Entender a alguien que habla despacio</li></ul></div>
+        <div><h3>Conmigo aprenderás…</h3><ul><li>Present simple y preguntas básicas</li><li>Números, horas y precios</li><li>Vocabulario del día a día</li></ul></div>
+      </div>
+<div class="pp" data-i="1" hidden>
+        <div><h3>En A2 puedes…</h3><ul><li>Contar qué hiciste el fin de semana</li><li>Desenvolverte en tiendas, hoteles y restaurantes</li><li>Escribir mensajes y emails cortos</li></ul></div>
+        <div><h3>Conmigo aprenderás…</h3><ul><li>Past simple</li><li>Comparativos y planes con going to</li><li>Situaciones de viaje</li></ul></div>
+      </div>
+<div class="pp" data-i="2">
+        <div><h3>En B1 puedes…</h3><ul><li>Hablar de experiencias, planes y opiniones</li><li>Seguir series con subtítulos</li><li>Salir del paso en casi cualquier viaje</li></ul></div>
+        <div><h3>Conmigo aprenderás…</h3><ul><li>Present perfect y condicionales</li><li>Phrasal verbs frecuentes</li><li>Dar y defender tu opinión</li></ul></div>
+      </div>
+<div class="pp" data-i="3" hidden>
+        <div><h3>En B2 puedes…</h3><ul><li>Conversar con fluidez con nativos</li><li>Participar en reuniones de trabajo</li><li>Entender artículos y series sin mucho esfuerzo</li></ul></div>
+        <div><h3>Conmigo aprenderás…</h3><ul><li>Tiempos narrativos y pasiva</li><li>Conectores para sonar natural</li><li>Vocabulario profesional</li></ul></div>
+      </div>
+<div class="pp" data-i="4" hidden>
+        <div><h3>En C1 puedes…</h3><ul><li>Expresarte con precisión y matices</li><li>Hacer presentaciones y negociar</li><li>Entender casi todo lo que oyes y lees</li></ul></div>
+        <div><h3>Conmigo aprenderás…</h3><ul><li>Estructuras avanzadas (inversión, mixed conditionals)</li><li>Registro formal e informal</li><li>Expresiones y colocaciones</li></ul></div>
+      </div>
+      <div class="pfoot"><span style="font-weight:700;color:var(--plum)">¿No sabes en qué punto estás?</span><a class="btn" href="test-de-nivel.html">Haz el test de nivel</a></div>
     </div>
   </div>
 </section>
@@ -291,6 +404,7 @@ button{font:inherit;cursor:pointer}
         <div class="ln" id="l60-5"><div><strong>Pack de 5</strong><small>18€ por clase</small><span class="sv">ahorras 10€</span></div><span class="eur">90€</span></div>
         <div class="ln" id="l60-10"><div><strong>Pack de 10</strong><small>17€ por clase</small><span class="sv">ahorras 30€</span></div><span class="eur" style="color:var(--pinkD)">170€</span></div>
       </div>
+    </div>
     </div>
   </div>
 </section>
@@ -440,6 +554,36 @@ function drawRes(){const r=document.getElementById('res');document.querySelector
 const box=document.getElementById('chatbox');
 document.querySelectorAll('.chip').forEach(c=>c.addEventListener('click',()=>{const p=box.querySelector('.pair[data-k="'+c.dataset.k+'"]');p.hidden=false;box.appendChild(p);c.disabled=true;box.scrollTo({top:box.scrollHeight,behavior:'smooth'})}));
 
+/* study room hotspots */
+document.querySelectorAll('.hs').forEach(b=>{const t=document.getElementById(b.getAttribute('aria-describedby'));
+  const open=v=>{document.querySelectorAll('.tip.on').forEach(x=>{if(x!==t){x.classList.remove('on')}});document.querySelectorAll('.hs').forEach(x=>{if(x!==b)x.setAttribute('aria-expanded','false')});t.classList.toggle('on',v);b.setAttribute('aria-expanded',String(v))};
+  let hov=0;
+  b.addEventListener('click',e=>{e.stopPropagation();open(Date.now()-hov<700?true:b.getAttribute('aria-expanded')!=='true')});
+  b.addEventListener('mouseenter',()=>{if(matchMedia('(hover:hover)').matches){hov=Date.now();open(true)}});
+  b.addEventListener('mouseleave',()=>{if(matchMedia('(hover:hover)').matches)open(false)});
+});
+document.addEventListener('click',()=>{document.querySelectorAll('.tip.on').forEach(x=>x.classList.remove('on'));document.querySelectorAll('.hs').forEach(x=>x.setAttribute('aria-expanded','false'))});
+
+/* word of the day */
+const W=[["cosy", "acogedor", "warm, comfortable and relaxing", "Our living room is really cosy in winter."], ["look forward to", "tener ganas de", "to feel happy about something that is going to happen", "I'm looking forward to the weekend."], ["reliable", "fiable", "that you can trust to do something well", "My old car is slow but very reliable."], ["figure out", "averiguar, entender", "to understand or solve something after thinking", "I can't figure out how this app works."], ["overwhelmed", "agobiado", "feeling that something is too much to deal with", "I felt overwhelmed on my first day at work."], ["bargain", "una ganga", "something bought for a lower price than usual", "These shoes were a real bargain."], ["catch up", "ponerse al día", "to talk to someone about what has happened since you last met", "Let's meet for coffee and catch up."], ["awkward", "incómodo", "making you feel embarrassed or uncomfortable", "There was an awkward silence after his joke."], ["deadline", "fecha límite", "the time by which something must be finished", "The deadline for the report is Friday."], ["run out of", "quedarse sin", "to have no more of something", "We've run out of milk."], ["straightforward", "sencillo", "easy to understand or do", "The instructions are quite straightforward."], ["hang out", "quedar, pasar el rato", "to spend time somewhere or with someone", "We usually hang out at the beach on Sundays."], ["worth it", "merecer la pena", "good enough to justify the time, money or effort", "The trip was long, but it was worth it."], ["get used to", "acostumbrarse a", "to become familiar with something new", "I'm getting used to working from home."], ["eventually", "finalmente, al final", "after a long time or after a lot of things have happened", "Eventually, we found the restaurant."], ["struggle", "costar, tener dificultades", "to find something very difficult to do", "I still struggle with phrasal verbs."], ["look after", "cuidar de", "to take care of someone or something", "Can you look after my cat this weekend?"], ["upset", "disgustado", "unhappy or worried because of something", "She was upset about the news."], ["pick up", "recoger; aprender sin estudiar", "to collect someone or something; to learn naturally", "I picked up some Italian on holiday."], ["actually", "en realidad", "used to say what is true, often surprising", "Actually, I've never been to London."], ["currently", "actualmente", "at the present time", "I'm currently working as a receptionist."], ["rush", "prisa; ir con prisa", "to do something or go somewhere very quickly", "Don't rush, we have plenty of time."], ["cheerful", "alegre", "happy and positive", "She's always cheerful in the mornings."], ["turn down", "rechazar; bajar (volumen)", "to say no to an offer; to lower the volume", "He turned down the job offer."], ["in charge of", "a cargo de", "responsible for someone or something", "Who's in charge of the project?"], ["handy", "práctico, útil", "useful and easy to use", "This little bag is really handy for travelling."], ["give up", "rendirse; dejar de", "to stop trying, or stop doing a habit", "Don't give up, you're improving every week."], ["cancel", "cancelar", "to decide that something will not happen", "The flight was cancelled because of the storm."], ["brilliant", "genial", "very good, excellent", "That's a brilliant idea!"], ["set up", "montar, organizar", "to start or arrange something", "She set up her own business last year."]];
+const today=new Date();const dayN=Math.floor(Date.UTC(today.getFullYear(),today.getMonth(),today.getDate())/864e5);
+let wOff=0;
+function drawWord(){const d=new Date(today.getFullYear(),today.getMonth(),today.getDate()+wOff);const w=W[((dayN+wOff)%W.length+W.length)%W.length];
+  document.getElementById('ww').textContent=w[0];const es=document.getElementById('wes');es.textContent=w[1];es.hidden=L!=='es';
+  document.getElementById('wdef').textContent=w[2];
+  document.getElementById('wex').textContent=w[3];
+  document.getElementById('wday').textContent=d.toLocaleDateString(L==='es'?'es-ES':'en-GB',{weekday:'long',day:'numeric',month:'long'});
+  document.getElementById('wprev').disabled=wOff<=-6;}
+function speak(t){try{const u=new SpeechSynthesisUtterance(t);u.lang='en-GB';u.rate=.9;const v=speechSynthesis.getVoices().find(v=>/^en(-|_)GB/i.test(v.lang))||speechSynthesis.getVoices().find(v=>/^en/i.test(v.lang));if(v)u.voice=v;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}}
+if(!('speechSynthesis' in window)){document.querySelectorAll('.say').forEach(b=>b.hidden=true)}
+document.getElementById('sayw').addEventListener('click',()=>speak(document.getElementById('ww').textContent));
+document.getElementById('saye').addEventListener('click',()=>speak(document.getElementById('wex').textContent));
+document.getElementById('wprev').addEventListener('click',()=>{wOff--;drawWord()});
+document.getElementById('wtoday').addEventListener('click',()=>{wOff=0;drawWord()});
+
+/* english path */
+document.querySelectorAll('.stop').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.stop').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));document.querySelectorAll('.pp').forEach(p=>p.hidden=p.dataset.i!==b.dataset.i)}));
+
 /* booking message */
 const F={type:'1',len:'20',lvl:'?',when:[]};
 document.querySelectorAll('.seg2').forEach(g=>g.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{const k=g.dataset.f;if(g.dataset.multi){const on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',String(on));F[k]=[...g.querySelectorAll('[aria-pressed=true]')].map(x=>x.dataset.v)}else{g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));F[k]=b.dataset.v}drawMsg()})));
@@ -457,7 +601,7 @@ function drawMsg(){
 }
 document.getElementById('cp').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(document.getElementById('pv').textContent);const o=document.getElementById('ok');o.hidden=false;setTimeout(()=>o.hidden=true,1800)}catch(e){}});
 
-drawStep();drawMsg();
+drawStep();drawMsg();drawWord();
 }
 </script>
 </body>
